@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+torch
+torchvision
+transformers
+easyocr
+opencv-python-headless
+numpy
+pandas
+Pillow
